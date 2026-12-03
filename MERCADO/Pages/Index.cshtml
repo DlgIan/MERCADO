@@ -1,0 +1,52 @@
+﻿@page
+@model IndexModel
+@{
+    ViewData["Title"] = "Mercado Fresco";
+}
+
+<section class="store-hero">
+    <div>
+        <p class="eyebrow">CALIDAD CERCA DE TI</p>
+        <h1>Todo lo que necesitas,<br /><span>más fresco que nunca.</span></h1>
+        <p class="hero-copy">Compra tus productos favoritos de forma fácil, rápida y segura.</p>
+        <a class="hero-button" href="#catalogo">Explorar productos <span>↓</span></a>
+    </div>
+    <div class="hero-art" aria-hidden="true"><span>✦</span><strong>fresco<br />y local</strong></div>
+</section>
+
+<div class="store-toolbar">
+    <div>
+        <p class="eyebrow">NUESTRO CATÁLOGO</p>
+        <h2 id="catalogo">Compra por categoría</h2>
+    </div>
+    <div class="category-tabs" id="category-tabs" role="tablist" aria-label="Categorías"></div>
+</div>
+
+<div class="store-layout">
+    <main>
+        <div class="product-grid" id="product-grid"></div>
+    </main>
+
+    <aside class="cart-panel" aria-label="Carrito de compra">
+        <div class="cart-heading">
+            <div><p class="eyebrow">TU COMPRA</p><h2>Carrito <span id="cart-count">0</span></h2></div>
+            <span class="cart-icon">🛒</span>
+        </div>
+        <div id="cart-items" class="cart-items">
+            <div class="empty-cart"><span>🧺</span><p>Tu carrito está vacío</p><small>Añade algo delicioso para empezar.</small></div>
+        </div>
+        <div class="cart-summary">
+            <div><span>Subtotal</span><strong id="cart-subtotal">0,00 €</strong></div>
+            <div><span>Envío</span><strong class="free-shipping">Gratis</strong></div>
+            <div class="total-row"><span>Total</span><strong id="cart-total">0,00 €</strong></div>
+            <button class="checkout-button" id="checkout-button" type="button" disabled>Finalizar compra <span>→</span></button>
+        </div>
+    </aside>
+</div>
+
+<div class="toast-message" id="toast-message" role="status" aria-live="polite"></div>
+<div class="easter-egg" id="easter-egg" role="dialog" aria-modal="true" aria-label="Huevo de Pascua">
+    <button class="close-egg" id="close-egg" type="button" aria-label="Cerrar">×</button>
+    <img src="https://api.memegen.link/images/drake/Are_you_window_shopping%3F/Add_to_cart!.jpg" alt="Meme de Drake: Are you window shopping? Add to cart!" />
+    <div><p class="eyebrow">¡RACHA CONSEGUIDA!</p><h2>Oye, tranquilo viejo</h2><p>Are you window shopping?</p></div>
+</div>
